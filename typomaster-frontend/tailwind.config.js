@@ -1,0 +1,293 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: [
+    "./index.html",
+    "./src/**/*.{js,ts,jsx,tsx}",
+  ],
+  theme: {
+    extend: {
+      colors: {
+        // Warm terracotta primary palette
+        primary: {
+          50: '#FDF5F2',
+          100: '#FBE8E0',
+          200: '#F7CFC0',
+          300: '#F0B09A',
+          400: '#E8917A',
+          500: '#E07A5F',
+          600: '#D4603F',
+          700: '#B84D30',
+          800: '#9C4A35',
+          900: '#7A3B2A',
+          950: '#4A1D14',
+        },
+        // Sage green accents
+        sage: {
+          50: '#F3F7F2',
+          100: '#E4ECE2',
+          200: '#C9DAC5',
+          300: '#A8C5A0',
+          400: '#82AB77',
+          500: '#5F8F54',
+          600: '#4A7342',
+          700: '#3A5B34',
+          800: '#30492C',
+          900: '#283C25',
+        },
+        // Sand warm neutrals
+        sand: {
+          50: '#FEFCF9',
+          100: '#FBF6EF',
+          200: '#F5EEDD',
+          300: '#EDE0C8',
+          400: '#E0CCA8',
+          500: '#D4B88A',
+          600: '#C4A06B',
+          700: '#A8824F',
+          800: '#8A6A41',
+          900: '#6E5436',
+        },
+        // Warm coral for highlights
+        coral: {
+          50: '#FFF3F0',
+          100: '#FFE4DD',
+          200: '#FFC9BB',
+          300: '#FFA38E',
+          400: '#FF7A60',
+          500: '#FF5733',
+          600: '#E83E1B',
+          700: '#C03012',
+          800: '#9D2B14',
+          900: '#7D2718',
+        },
+        // Refined neutral for text
+        dark: {
+          50: '#FAF9F7',
+          100: '#F3F1ED',
+          200: '#E8E4DE',
+          300: '#D4CFC6',
+          400: '#A8A194',
+          500: '#7D7567',
+          600: '#5E564A',
+          700: '#454037',
+          800: '#302C26',
+          900: '#1C1A16',
+          950: '#0D0C0A',
+        },
+        // Surface tokens for layered card backgrounds
+        surface: {
+          0: '#FAFAF8',
+          1: '#FFFFFF',
+          2: '#F8F7F4',
+          3: '#F3F1ED',
+          raised: '#FFFFFF',
+        },
+        accent: {
+          green: '#5F8F54',
+          red: '#C4463A',
+          yellow: '#C49A3C',
+          blue: '#4A7FB5',
+          purple: '#7B5EA7',
+        }
+      },
+      fontFamily: {
+        mono: ['JetBrains Mono', 'Fira Code', 'monospace'],
+        sans: ['Inter', 'system-ui', 'sans-serif'],
+        display: ['Playfair Display', 'Georgia', 'serif'],
+        heading: ['Inter', 'system-ui', 'sans-serif'],
+        dyslexic: ['OpenDyslexic', 'sans-serif'],
+      },
+      boxShadow: {
+        'card-xs': '0 1px 2px 0 rgba(120, 80, 50, 0.03)',
+        'card': '0 1px 3px 0 rgba(120, 80, 50, 0.06), 0 1px 2px -1px rgba(120, 80, 50, 0.04)',
+        'card-hover': '0 10px 32px -5px rgba(120, 80, 50, 0.1), 0 4px 12px -6px rgba(120, 80, 50, 0.06)',
+        'card-lg': '0 16px 48px -8px rgba(120, 80, 50, 0.12), 0 8px 20px -6px rgba(120, 80, 50, 0.06)',
+        'navbar': '0 1px 3px 0 rgba(120, 80, 50, 0.04)',
+        'soft': '0 2px 8px -2px rgba(120, 80, 50, 0.08), 0 1px 3px -1px rgba(120, 80, 50, 0.04)',
+        'elevated': '0 16px 48px -8px rgba(120, 80, 50, 0.14), 0 8px 20px -6px rgba(120, 80, 50, 0.08)',
+        'warm-glow': '0 0 24px -4px rgba(224, 122, 95, 0.2)',
+        'warm-glow-lg': '0 0 48px -8px rgba(224, 122, 95, 0.25)',
+        'warm-lg': '0 10px 30px -5px rgba(120, 80, 50, 0.1), 0 4px 12px -6px rgba(120, 80, 50, 0.05)',
+        'inner-warm': 'inset 0 2px 4px 0 rgba(120, 80, 50, 0.04)',
+        'inner-soft': 'inset 0 1px 2px 0 rgba(120, 80, 50, 0.06)',
+        'modal': '0 24px 64px -12px rgba(30, 25, 20, 0.2), 0 12px 28px -8px rgba(30, 25, 20, 0.1)',
+        'focus-ring': '0 0 0 3px rgba(224, 122, 95, 0.15)',
+      },
+      borderRadius: {
+        '2xl': '1rem',
+        '3xl': '1.5rem',
+        '4xl': '2rem',
+      },
+      animation: {
+        'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+        'fade-in': 'fadeIn 0.6s cubic-bezier(0.16, 1, 0.3, 1)',
+        'fade-in-up': 'fadeInUp 0.7s cubic-bezier(0.16, 1, 0.3, 1)',
+        'fade-in-down': 'fadeInDown 0.5s cubic-bezier(0.16, 1, 0.3, 1)',
+        'slide-up': 'slideUp 0.5s cubic-bezier(0.16, 1, 0.3, 1)',
+        'slide-down': 'slideDown 0.4s cubic-bezier(0.16, 1, 0.3, 1)',
+        'slide-in-left': 'slideInLeft 0.5s cubic-bezier(0.16, 1, 0.3, 1)',
+        'slide-in-right': 'slideInRight 0.5s cubic-bezier(0.16, 1, 0.3, 1)',
+        'cursor-blink': 'cursorBlink 1s step-end infinite',
+        'float': 'float 6s ease-in-out infinite',
+        'float-slow': 'float 10s ease-in-out infinite',
+        'float-delayed': 'float 8s ease-in-out infinite 2s',
+        'shimmer': 'shimmer 2.5s ease-in-out infinite',
+        'gradient-shift': 'gradientShift 8s ease infinite',
+        'count-up': 'countUp 0.6s ease-out',
+        'bounce-in': 'bounceIn 0.6s cubic-bezier(0.68, -0.55, 0.27, 1.55)',
+        'scale-in': 'scaleIn 0.4s cubic-bezier(0.16, 1, 0.3, 1)',
+        'spin-slow': 'spin 8s linear infinite',
+        'wiggle': 'wiggle 0.5s ease-in-out',
+        'pop': 'pop 0.3s cubic-bezier(0.16, 1, 0.3, 1)',
+        'glow-pulse': 'glowPulse 2s ease-in-out infinite',
+        'ripple': 'ripple 0.6s ease-out',
+        'stagger-in': 'staggerIn 0.5s cubic-bezier(0.16, 1, 0.3, 1) both',
+        'morph': 'morph 8s ease-in-out infinite',
+        'text-reveal': 'textReveal 0.8s cubic-bezier(0.16, 1, 0.3, 1)',
+        'blur-in': 'blurIn 0.5s cubic-bezier(0.16, 1, 0.3, 1)',
+        'breathe': 'breathe 4s ease-in-out infinite',
+        'rotate-slow': 'rotateSlow 20s linear infinite',
+        'scale-pulse': 'scalePulse 2s ease-in-out infinite',
+        'draw-in': 'drawIn 1s cubic-bezier(0.16, 1, 0.3, 1)',
+        'slide-up-fade': 'slideUpFade 0.5s cubic-bezier(0.16, 1, 0.3, 1)',
+        'overlay-in': 'overlayIn 0.4s cubic-bezier(0.16, 1, 0.3, 1)',
+        'card-enter': 'cardEnterAnim 0.5s cubic-bezier(0.16, 1, 0.3, 1)',
+      },
+      keyframes: {
+        fadeIn: {
+          '0%': { opacity: '0' },
+          '100%': { opacity: '1' },
+        },
+        fadeInUp: {
+          '0%': { opacity: '0', transform: 'translateY(24px)' },
+          '100%': { opacity: '1', transform: 'translateY(0)' },
+        },
+        fadeInDown: {
+          '0%': { opacity: '0', transform: 'translateY(-12px)' },
+          '100%': { opacity: '1', transform: 'translateY(0)' },
+        },
+        slideUp: {
+          '0%': { transform: 'translateY(20px)', opacity: '0' },
+          '100%': { transform: 'translateY(0)', opacity: '1' },
+        },
+        slideDown: {
+          '0%': { transform: 'translateY(-16px)', opacity: '0' },
+          '100%': { transform: 'translateY(0)', opacity: '1' },
+        },
+        slideInLeft: {
+          '0%': { transform: 'translateX(-24px)', opacity: '0' },
+          '100%': { transform: 'translateX(0)', opacity: '1' },
+        },
+        slideInRight: {
+          '0%': { transform: 'translateX(24px)', opacity: '0' },
+          '100%': { transform: 'translateX(0)', opacity: '1' },
+        },
+        cursorBlink: {
+          '0%, 100%': { opacity: '1' },
+          '50%': { opacity: '0' },
+        },
+        float: {
+          '0%, 100%': { transform: 'translateY(0)' },
+          '50%': { transform: 'translateY(-10px)' },
+        },
+        shimmer: {
+          '0%': { backgroundPosition: '-200% center' },
+          '100%': { backgroundPosition: '200% center' },
+        },
+        gradientShift: {
+          '0%, 100%': { backgroundPosition: '0% 50%' },
+          '50%': { backgroundPosition: '100% 50%' },
+        },
+        countUp: {
+          '0%': { transform: 'translateY(20px)', opacity: '0' },
+          '100%': { transform: 'translateY(0)', opacity: '1' },
+        },
+        bounceIn: {
+          '0%': { transform: 'scale(0.3)', opacity: '0' },
+          '50%': { transform: 'scale(1.05)' },
+          '70%': { transform: 'scale(0.9)' },
+          '100%': { transform: 'scale(1)', opacity: '1' },
+        },
+        scaleIn: {
+          '0%': { transform: 'scale(0.9)', opacity: '0' },
+          '100%': { transform: 'scale(1)', opacity: '1' },
+        },
+        wiggle: {
+          '0%, 100%': { transform: 'rotate(0deg)' },
+          '25%': { transform: 'rotate(-3deg)' },
+          '75%': { transform: 'rotate(3deg)' },
+        },
+        pop: {
+          '0%': { transform: 'scale(0.95)' },
+          '50%': { transform: 'scale(1.02)' },
+          '100%': { transform: 'scale(1)' },
+        },
+        glowPulse: {
+          '0%, 100%': { boxShadow: '0 0 0 0 rgba(224, 122, 95, 0)' },
+          '50%': { boxShadow: '0 0 24px 4px rgba(224, 122, 95, 0.15)' },
+        },
+        ripple: {
+          '0%': { transform: 'scale(0)', opacity: '0.8' },
+          '100%': { transform: 'scale(4)', opacity: '0' },
+        },
+        staggerIn: {
+          '0%': { opacity: '0', transform: 'translateY(16px) scale(0.97)' },
+          '100%': { opacity: '1', transform: 'translateY(0) scale(1)' },
+        },
+        morph: {
+          '0%, 100%': { borderRadius: '60% 40% 30% 70% / 60% 30% 70% 40%' },
+          '50%': { borderRadius: '30% 60% 70% 40% / 50% 60% 30% 60%' },
+        },
+        textReveal: {
+          '0%': { clipPath: 'inset(0 100% 0 0)' },
+          '100%': { clipPath: 'inset(0 0 0 0)' },
+        },
+        blurIn: {
+          '0%': { opacity: '0', filter: 'blur(12px)' },
+          '100%': { opacity: '1', filter: 'blur(0)' },
+        },
+        breathe: {
+          '0%, 100%': { transform: 'scale(1)', opacity: '0.5' },
+          '50%': { transform: 'scale(1.05)', opacity: '0.8' },
+        },
+        rotateSlow: {
+          '0%': { transform: 'rotate(0deg)' },
+          '100%': { transform: 'rotate(360deg)' },
+        },
+        scalePulse: {
+          '0%, 100%': { transform: 'scale(1)' },
+          '50%': { transform: 'scale(1.03)' },
+        },
+        drawIn: {
+          '0%': { strokeDashoffset: '100%', opacity: '0' },
+          '100%': { strokeDashoffset: '0', opacity: '1' },
+        },
+        slideUpFade: {
+          '0%': { transform: 'translateY(32px)', opacity: '0', filter: 'blur(4px)' },
+          '100%': { transform: 'translateY(0)', opacity: '1', filter: 'blur(0)' },
+        },
+        overlayIn: {
+          '0%': { opacity: '0', backdropFilter: 'blur(0)' },
+          '100%': { opacity: '1', backdropFilter: 'blur(12px)' },
+        },
+        cardEnterAnim: {
+          '0%': { opacity: '0', transform: 'translateY(40px) scale(0.92)', filter: 'blur(4px)' },
+          '100%': { opacity: '1', transform: 'translateY(0) scale(1)', filter: 'blur(0)' },
+        },
+      },
+      backgroundImage: {
+        'warm-gradient': 'linear-gradient(135deg, #FAFAF8 0%, #FDF5F2 50%, #F3F7F2 100%)',
+        'hero-gradient': 'linear-gradient(135deg, #E07A5F 0%, #D4603F 50%, #B84D30 100%)',
+        'card-gradient': 'linear-gradient(145deg, rgba(255, 255, 255, 0.8) 0%, rgba(250, 250, 248, 0.9) 100%)',
+        'sage-gradient': 'linear-gradient(135deg, #F3F7F2 0%, #E4ECE2 100%)',
+        'sand-gradient': 'linear-gradient(135deg, #FEFCF9 0%, #F5EEDD 100%)',
+        'surface-gradient': 'linear-gradient(180deg, #FAFAF8 0%, #F5F3EF 100%)',
+      },
+      transitionTimingFunction: {
+        'spring': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'bounce-out': 'cubic-bezier(0.34, 1.56, 0.64, 1)',
+      },
+    },
+  },
+  plugins: [],
+}
